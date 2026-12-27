@@ -1,0 +1,10 @@
+# 狐妖小红娘私服 hosts
+# 用于 Android 设备（Virtual Hosts / hosts 导入）
+# 换局域网/公网服务器时只改下面这一行 IP
+192.168.10.8 download.3.10274.tc.gcloudgbs.com
+192.168.10.8 gcloudgbs.com
+192.168.10.8 mtcls.qq.com
+192.168.10.8 fox.vkeys.cn
+# 不要劫持官方域名（走官方云端）：
+# cloudctrl.gcloud.qq.com
+# *.msdk.qq.com

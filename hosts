@@ -5,6 +5,7 @@
 192.168.10.8 gcloudgbs.com
 192.168.10.8 mtcls.qq.com
 192.168.10.8 fox.vkeys.cn
+# MSDK 公告（需搭配新版 client-apk：内置私服 CA 且关闭 HttpDns）
+192.168.10.8 ap6.ssl.msdk.qq.com
 # 不要劫持官方域名（走官方云端）：
 # cloudctrl.gcloud.qq.com
-# *.msdk.qq.com
